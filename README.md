@@ -103,6 +103,10 @@ Tudo foi feito com pandas e numpy, sem caixa-preta, para que cada número possa 
 | --- | --- |
 | ![Aba Canais](imagens/canais.png) | ![Aba Atendimento](imagens/atendimento.png) |
 
+| Reputação | |
+| --- | --- |
+| ![Aba Reputação](imagens/reputacao.png) | |
+
 ## Ferramentas
 
 - **Python**, **pandas** e **numpy**: geração dos dados, indicadores, segmentação e previsão
@@ -159,6 +163,6 @@ dashboard-confeitaria/
 
 ## Autora
 
-**Isabela Medeiros de Araujo** · Analista de dados e desenvolvedora em formação, de Belo Horizonte
+**Isabela Medeiros de Araujo** · Análise de dados com Power BI e Python · Belo Horizonte · Remoto
 
-💼 [LinkedIn](https://www.linkedin.com/in/isabela-medeiros-de-araujo)
+💼 [LinkedIn](https://www.linkedin.com/in/isabela-medeiros-de-araujo) · 📂 [Outros projetos](https://github.com/imedeirosanalytics)
