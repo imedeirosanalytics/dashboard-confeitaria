@@ -143,4 +143,4 @@ dashboard-confeitaria/
 
 **Isabela Medeiros de Araujo** · Analista de dados e desenvolvedora em formação, de Belo Horizonte
 
-💼 [LinkedIn](COLE-AQUI-O-LINK-DO-SEU-LINKEDIN)
+💼 [LinkedIn](https://www.linkedin.com/in/isabela-medeiros-de-araujo)
