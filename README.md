@@ -5,7 +5,7 @@
 ![Plotly](https://img.shields.io/badge/Plotly-gráficos-3F4F75?logo=plotly&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-dashboard-FF4B4B?logo=streamlit&logoColor=white)
 
-> **🔗 Acesse o dashboard ao vivo:** [COLE AQUI O LINK DO STREAMLIT]
+> **🔗 Acesse o dashboard ao vivo:** [doce-lume-dashboard.streamlit.app](https://doce-lume-dashboard.streamlit.app)
 
 Painel interativo que mostra a uma confeitaria de delivery **onde ela ganha dinheiro, onde perde vendas e o que fazer a respeito**. Ele cruza pedidos, conversas no WhatsApp e no Instagram, taxas do iFood e avaliações no Google.
 
@@ -98,7 +98,7 @@ São 12 meses de operação (dez/2025 a nov/2026) em 5 tabelas que se conectam p
 
 ```bash
 # 1. Baixe o projeto
-git clone https://github.com/SEU-USUARIO/dashboard-confeitaria.git
+git clone https://github.com/imedeirosanalytics/dashboard-confeitaria.git
 cd dashboard-confeitaria
 
 # 2. Instale as bibliotecas
