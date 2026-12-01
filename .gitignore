@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Streamlit (segredos nunca vão para o GitHub)
+.streamlit/secrets.toml
+log_instalacao.txt
+imagens/LEIA-ME.md

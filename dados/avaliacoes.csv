@@ -1,0 +1,538 @@
+data,id_pedido,nota,motivo_principal,respondida_pela_loja
+2025-12-04,15,5,Atendimento,False
+2025-12-02,27,5,Sabor,False
+2025-12-05,54,5,Entrega rápida,True
+2025-12-06,56,5,Sabor,False
+2025-12-06,64,4,Sabor,False
+2025-12-05,70,5,Apresentação do produto,True
+2025-12-05,80,5,Atendimento,False
+2025-12-05,85,3,Atraso na entrega,True
+2025-12-06,88,4,Apresentação do produto,True
+2025-12-09,111,4,Sabor,False
+2025-12-08,118,5,Entrega rápida,False
+2025-12-10,130,4,Sabor,False
+2025-12-11,137,5,Atendimento,False
+2025-12-12,156,3,Demora para responder,True
+2025-12-11,162,5,Atendimento,True
+2025-12-13,176,5,Atendimento,False
+2025-12-14,182,3,Demora para responder,False
+2025-12-15,203,5,Atendimento,True
+2025-12-15,205,4,Entrega rápida,False
+2025-12-15,216,5,Atendimento,False
+2025-12-15,226,4,Sabor,False
+2025-12-17,250,5,Sabor,False
+2025-12-18,259,5,Sabor,True
+2025-12-16,265,4,Atendimento,True
+2025-12-18,269,2,Preço alto,False
+2025-12-19,270,5,Apresentação do produto,True
+2025-12-19,289,4,Apresentação do produto,False
+2025-12-21,302,3,Produto chegou danificado,False
+2025-12-21,332,5,Sabor,False
+2025-12-20,341,5,Atendimento,True
+2025-12-22,352,5,Atendimento,False
+2025-12-20,357,4,Apresentação do produto,False
+2025-12-23,393,5,Sabor,False
+2025-12-22,395,4,Sabor,False
+2025-12-24,412,3,Sabor abaixo do esperado,False
+2025-12-22,414,5,Atendimento,True
+2025-12-23,421,5,Atendimento,True
+2025-12-23,432,4,Sabor,True
+2025-12-26,449,5,Sabor,False
+2025-12-25,451,5,Atendimento,False
+2025-12-25,459,4,Sabor,True
+2025-12-24,465,5,Sabor,False
+2025-12-27,477,4,Atendimento,True
+2025-12-27,491,5,Entrega rápida,False
+2025-12-30,522,3,Atraso na entrega,False
+2025-12-29,525,5,Atendimento,False
+2025-12-28,526,2,Produto chegou danificado,False
+2025-12-30,536,5,Atendimento,False
+2025-12-30,541,5,Sabor,True
+2025-12-30,546,4,Entrega rápida,False
+2026-01-05,606,5,Sabor,True
+2026-01-09,641,4,Atendimento,True
+2026-01-07,642,5,Sabor,False
+2026-01-09,645,5,Sabor,False
+2026-01-10,663,5,Atendimento,True
+2026-01-10,668,5,Entrega rápida,False
+2026-01-10,684,5,Apresentação do produto,True
+2026-01-10,688,4,Apresentação do produto,False
+2026-01-11,695,5,Sabor,False
+2026-01-13,699,3,Produto chegou danificado,False
+2026-01-12,707,5,Apresentação do produto,True
+2026-01-16,744,5,Sabor,True
+2026-01-17,750,5,Apresentação do produto,False
+2026-01-20,772,4,Sabor,False
+2026-01-22,804,3,Sabor abaixo do esperado,False
+2026-01-21,809,4,Apresentação do produto,False
+2026-01-24,812,5,Apresentação do produto,True
+2026-01-24,818,4,Entrega rápida,False
+2026-01-23,821,5,Sabor,False
+2026-01-25,826,4,Entrega rápida,False
+2026-01-26,833,5,Atendimento,True
+2026-01-26,858,5,Sabor,True
+2026-01-26,859,3,Sabor abaixo do esperado,False
+2026-01-27,868,5,Atendimento,False
+2026-01-29,877,5,Sabor,True
+2026-01-30,885,4,Atendimento,False
+2026-01-31,897,4,Sabor,False
+2026-01-31,926,5,Atendimento,False
+2026-02-02,928,4,Sabor,False
+2026-02-03,933,4,Sabor,False
+2026-02-01,934,5,Sabor,False
+2026-02-01,937,5,Apresentação do produto,False
+2026-02-01,941,5,Sabor,False
+2026-02-02,960,5,Atendimento,False
+2026-02-05,966,4,Atendimento,False
+2026-02-04,967,5,Entrega rápida,False
+2026-02-04,971,5,Apresentação do produto,False
+2026-02-05,974,5,Sabor,True
+2026-02-06,983,4,Apresentação do produto,False
+2026-02-08,995,5,Atendimento,True
+2026-02-08,1006,4,Apresentação do produto,True
+2026-02-07,1009,5,Sabor,False
+2026-02-07,1011,5,Sabor,False
+2026-02-09,1034,5,Sabor,True
+2026-02-10,1055,5,Atendimento,False
+2026-02-12,1067,4,Apresentação do produto,False
+2026-02-15,1096,5,Sabor,False
+2026-02-16,1103,5,Entrega rápida,False
+2026-02-15,1108,5,Apresentação do produto,False
+2026-02-15,1116,5,Sabor,False
+2026-02-16,1124,5,Entrega rápida,False
+2026-02-18,1139,4,Apresentação do produto,False
+2026-02-18,1146,4,Sabor,True
+2026-02-23,1190,5,Sabor,False
+2026-02-23,1199,4,Atendimento,False
+2026-02-21,1201,4,Atendimento,False
+2026-02-25,1233,3,Preço alto,False
+2026-02-26,1235,5,Sabor,False
+2026-02-28,1274,5,Apresentação do produto,False
+2026-03-02,1293,5,Sabor,True
+2026-03-02,1297,4,Atendimento,False
+2026-03-02,1298,5,Sabor,False
+2026-03-01,1302,4,Sabor,False
+2026-03-01,1330,4,Apresentação do produto,True
+2026-03-03,1343,5,Apresentação do produto,False
+2026-03-03,1344,4,Atendimento,False
+2026-03-03,1347,5,Sabor,True
+2026-03-05,1375,5,Atendimento,False
+2026-03-08,1400,5,Sabor,False
+2026-03-07,1401,5,Apresentação do produto,False
+2026-03-07,1412,5,Sabor,False
+2026-03-07,1415,5,Atendimento,True
+2026-03-09,1445,5,Apresentação do produto,False
+2026-03-11,1454,4,Atendimento,False
+2026-03-12,1470,5,Apresentação do produto,True
+2026-03-12,1471,4,Atendimento,False
+2026-03-11,1474,5,Sabor,False
+2026-03-12,1484,5,Sabor,False
+2026-03-14,1489,4,Atendimento,False
+2026-03-15,1500,4,Sabor,False
+2026-03-14,1503,5,Sabor,False
+2026-03-15,1516,4,Atendimento,False
+2026-03-15,1520,5,Atendimento,True
+2026-03-19,1542,4,Apresentação do produto,True
+2026-03-18,1549,4,Atendimento,False
+2026-03-19,1553,5,Sabor,False
+2026-03-18,1554,5,Entrega rápida,True
+2026-03-20,1591,5,Atendimento,False
+2026-03-21,1596,5,Entrega rápida,False
+2026-03-21,1598,5,Apresentação do produto,False
+2026-03-23,1629,3,Atraso na entrega,False
+2026-03-24,1634,5,Atendimento,True
+2026-03-24,1640,5,Entrega rápida,False
+2026-03-26,1678,5,Atendimento,False
+2026-03-27,1709,4,Atendimento,False
+2026-03-29,1718,4,Sabor,True
+2026-03-29,1719,4,Sabor,False
+2026-03-28,1724,4,Atendimento,False
+2026-03-29,1738,5,Sabor,False
+2026-03-29,1745,3,Sabor abaixo do esperado,False
+2026-03-30,1778,5,Sabor,False
+2026-03-31,1783,3,Preço alto,False
+2026-04-01,1787,4,Atendimento,False
+2026-04-01,1808,5,Sabor,False
+2026-04-03,1814,3,Atraso na entrega,False
+2026-04-04,1833,4,Entrega rápida,False
+2026-04-02,1836,3,Preço alto,False
+2026-04-04,1841,3,Demora para responder,True
+2026-04-03,1857,5,Sabor,True
+2026-04-05,1860,5,Entrega rápida,False
+2026-04-03,1865,4,Sabor,True
+2026-04-05,1868,3,Demora para responder,False
+2026-04-04,1869,4,Sabor,False
+2026-04-05,1879,5,Entrega rápida,False
+2026-04-05,1885,5,Apresentação do produto,False
+2026-04-05,1889,5,Atendimento,False
+2026-04-05,1898,4,Sabor,False
+2026-04-06,1914,4,Sabor,False
+2026-04-06,1915,4,Sabor,False
+2026-04-07,1922,5,Sabor,False
+2026-04-05,1925,5,Atendimento,True
+2026-04-05,1930,5,Entrega rápida,False
+2026-04-07,1941,4,Atendimento,False
+2026-04-08,1965,4,Atendimento,False
+2026-04-10,1966,5,Apresentação do produto,True
+2026-04-09,1981,5,Entrega rápida,False
+2026-04-10,1984,4,Atendimento,False
+2026-04-09,1988,3,Produto chegou danificado,True
+2026-04-10,1991,4,Entrega rápida,False
+2026-04-11,2005,4,Atendimento,True
+2026-04-12,2011,5,Atendimento,False
+2026-04-13,2021,5,Sabor,True
+2026-04-12,2049,5,Entrega rápida,True
+2026-04-13,2053,5,Sabor,False
+2026-04-16,2082,5,Sabor,True
+2026-04-17,2083,5,Sabor,False
+2026-04-17,2085,4,Atendimento,True
+2026-04-17,2089,5,Atendimento,True
+2026-04-18,2123,5,Sabor,True
+2026-04-19,2136,4,Sabor,False
+2026-04-21,2139,5,Entrega rápida,True
+2026-04-21,2158,4,Sabor,False
+2026-04-22,2167,3,Demora para responder,False
+2026-04-21,2170,5,Sabor,False
+2026-04-22,2173,5,Sabor,True
+2026-04-22,2183,5,Atendimento,True
+2026-04-23,2184,5,Sabor,False
+2026-04-23,2196,5,Atendimento,False
+2026-04-24,2200,4,Sabor,False
+2026-04-26,2212,5,Sabor,False
+2026-04-26,2213,4,Apresentação do produto,True
+2026-04-25,2217,5,Atendimento,False
+2026-04-25,2241,5,Sabor,True
+2026-04-27,2257,5,Atendimento,False
+2026-04-28,2260,5,Apresentação do produto,True
+2026-04-27,2269,5,Sabor,False
+2026-04-28,2276,4,Sabor,True
+2026-04-29,2294,4,Sabor,True
+2026-04-28,2301,5,Apresentação do produto,True
+2026-05-01,2313,5,Sabor,False
+2026-05-03,2342,3,Atraso na entrega,False
+2026-05-04,2348,5,Entrega rápida,False
+2026-05-03,2372,4,Apresentação do produto,False
+2026-05-03,2374,4,Entrega rápida,False
+2026-05-06,2388,4,Atendimento,True
+2026-05-06,2414,5,Sabor,False
+2026-05-07,2416,4,Sabor,False
+2026-05-09,2460,3,Atraso na entrega,False
+2026-05-08,2472,4,Sabor,False
+2026-05-08,2495,5,Sabor,False
+2026-05-09,2508,4,Apresentação do produto,False
+2026-05-10,2520,3,Atraso na entrega,False
+2026-05-09,2531,3,Demora para responder,True
+2026-05-10,2543,4,Entrega rápida,False
+2026-05-11,2554,5,Apresentação do produto,True
+2026-05-12,2555,3,Produto chegou danificado,False
+2026-05-12,2558,4,Apresentação do produto,False
+2026-05-12,2571,5,Sabor,False
+2026-05-13,2580,5,Apresentação do produto,False
+2026-05-13,2582,5,Atendimento,True
+2026-05-15,2599,4,Sabor,False
+2026-05-14,2607,5,Atendimento,False
+2026-05-16,2614,5,Sabor,True
+2026-05-16,2627,5,Sabor,False
+2026-05-17,2630,4,Atendimento,True
+2026-05-18,2633,5,Sabor,True
+2026-05-18,2639,4,Sabor,False
+2026-05-16,2640,5,Entrega rápida,True
+2026-05-16,2650,4,Atendimento,False
+2026-05-16,2652,4,Entrega rápida,False
+2026-05-18,2654,4,Atendimento,False
+2026-05-19,2658,5,Sabor,True
+2026-05-17,2661,5,Sabor,False
+2026-05-17,2663,4,Apresentação do produto,True
+2026-05-18,2672,4,Atendimento,False
+2026-05-22,2706,5,Atendimento,True
+2026-05-22,2713,5,Atendimento,False
+2026-05-23,2726,5,Entrega rápida,True
+2026-05-25,2754,5,Sabor,False
+2026-05-25,2755,5,Sabor,True
+2026-05-26,2761,5,Apresentação do produto,False
+2026-05-26,2764,5,Atendimento,False
+2026-05-27,2770,5,Sabor,False
+2026-05-26,2783,5,Sabor,False
+2026-05-27,2789,5,Sabor,False
+2026-05-28,2795,4,Sabor,False
+2026-05-29,2820,5,Atendimento,True
+2026-05-30,2824,4,Entrega rápida,False
+2026-05-29,2831,5,Sabor,False
+2026-05-30,2835,5,Entrega rápida,False
+2026-05-30,2837,4,Sabor,False
+2026-05-31,2839,4,Sabor,False
+2026-05-29,2842,5,Atendimento,True
+2026-05-31,2848,5,Entrega rápida,True
+2026-05-31,2867,5,Sabor,True
+2026-06-02,2870,5,Apresentação do produto,False
+2026-06-02,2884,4,Atendimento,True
+2026-06-03,2894,5,Entrega rápida,False
+2026-06-03,2898,5,Atendimento,False
+2026-06-04,2905,5,Sabor,False
+2026-06-03,2910,5,Sabor,False
+2026-06-02,2911,4,Sabor,True
+2026-06-05,2938,4,Atendimento,False
+2026-06-06,2962,3,Atraso na entrega,False
+2026-06-07,2967,4,Apresentação do produto,False
+2026-06-07,2968,3,Preço alto,True
+2026-06-07,2977,5,Entrega rápida,False
+2026-06-07,2982,4,Sabor,False
+2026-06-09,3001,4,Sabor,True
+2026-06-10,3006,5,Atendimento,False
+2026-06-09,3010,4,Sabor,False
+2026-06-11,3060,4,Sabor,True
+2026-06-11,3068,4,Apresentação do produto,False
+2026-06-11,3071,4,Sabor,False
+2026-06-13,3074,4,Atendimento,True
+2026-06-13,3081,4,Atendimento,True
+2026-06-13,3083,5,Atendimento,True
+2026-06-12,3090,4,Sabor,True
+2026-06-15,3115,5,Entrega rápida,False
+2026-06-14,3121,4,Sabor,True
+2026-06-13,3123,3,Sabor abaixo do esperado,False
+2026-06-14,3129,4,Entrega rápida,False
+2026-06-16,3131,4,Atendimento,False
+2026-06-16,3134,5,Entrega rápida,False
+2026-06-16,3145,5,Sabor,False
+2026-06-17,3155,5,Atendimento,False
+2026-06-19,3161,5,Sabor,False
+2026-06-17,3173,5,Apresentação do produto,False
+2026-06-19,3205,5,Sabor,False
+2026-06-20,3217,5,Sabor,False
+2026-06-21,3231,4,Entrega rápida,False
+2026-06-23,3270,5,Atendimento,False
+2026-06-26,3283,5,Sabor,False
+2026-06-25,3285,5,Sabor,False
+2026-06-27,3288,5,Sabor,True
+2026-06-28,3318,5,Sabor,False
+2026-06-29,3333,5,Sabor,False
+2026-06-29,3342,5,Sabor,True
+2026-06-28,3369,5,Sabor,False
+2026-06-29,3385,4,Apresentação do produto,True
+2026-07-02,3398,4,Apresentação do produto,False
+2026-07-02,3415,4,Apresentação do produto,False
+2026-07-02,3422,4,Sabor,False
+2026-07-05,3431,5,Atendimento,False
+2026-07-05,3447,5,Sabor,False
+2026-07-04,3460,4,Atendimento,True
+2026-07-06,3475,4,Sabor,True
+2026-07-05,3477,5,Atendimento,True
+2026-07-09,3508,5,Entrega rápida,True
+2026-07-09,3518,4,Apresentação do produto,False
+2026-07-11,3534,5,Apresentação do produto,False
+2026-07-12,3548,4,Sabor,True
+2026-07-11,3570,5,Apresentação do produto,False
+2026-07-13,3599,5,Entrega rápida,True
+2026-07-15,3622,5,Entrega rápida,False
+2026-07-16,3626,4,Atendimento,False
+2026-07-14,3628,4,Sabor,False
+2026-07-17,3651,4,Atendimento,False
+2026-07-16,3652,5,Atendimento,False
+2026-07-18,3657,5,Sabor,False
+2026-07-17,3658,5,Entrega rápida,True
+2026-07-18,3661,4,Sabor,False
+2026-07-18,3664,4,Sabor,False
+2026-07-19,3683,4,Atendimento,False
+2026-07-19,3685,3,Atraso na entrega,False
+2026-07-18,3687,5,Atendimento,True
+2026-07-17,3689,5,Apresentação do produto,False
+2026-07-20,3690,5,Atendimento,True
+2026-07-19,3696,4,Apresentação do produto,False
+2026-07-18,3697,5,Sabor,False
+2026-07-20,3705,4,Sabor,False
+2026-07-24,3769,4,Atendimento,False
+2026-07-25,3771,4,Sabor,False
+2026-07-23,3774,4,Apresentação do produto,True
+2026-07-24,3791,5,Sabor,False
+2026-07-25,3800,3,Demora para responder,False
+2026-07-26,3821,5,Entrega rápida,False
+2026-07-26,3829,4,Atendimento,True
+2026-07-28,3841,5,Sabor,False
+2026-07-31,3861,4,Atendimento,True
+2026-07-30,3881,5,Entrega rápida,False
+2026-07-31,3902,5,Apresentação do produto,False
+2026-08-02,3911,4,Apresentação do produto,True
+2026-08-04,3921,5,Entrega rápida,False
+2026-08-05,3956,5,Entrega rápida,True
+2026-08-06,3959,4,Entrega rápida,True
+2026-08-07,3960,5,Sabor,True
+2026-08-08,3974,5,Sabor,False
+2026-08-07,3981,4,Sabor,False
+2026-08-10,4006,4,Sabor,False
+2026-08-11,4007,5,Atendimento,False
+2026-08-11,4038,5,Entrega rápida,False
+2026-08-13,4044,4,Entrega rápida,False
+2026-08-12,4046,5,Sabor,False
+2026-08-14,4051,5,Entrega rápida,True
+2026-08-13,4055,5,Entrega rápida,True
+2026-08-13,4056,5,Atendimento,False
+2026-08-15,4060,5,Sabor,True
+2026-08-13,4066,4,Apresentação do produto,False
+2026-08-14,4079,5,Atendimento,False
+2026-08-16,4092,4,Sabor,False
+2026-08-15,4096,5,Atendimento,False
+2026-08-17,4098,4,Atendimento,False
+2026-08-16,4104,3,Sabor abaixo do esperado,False
+2026-08-17,4115,4,Atendimento,True
+2026-08-16,4121,5,Apresentação do produto,False
+2026-08-18,4136,4,Apresentação do produto,False
+2026-08-21,4169,4,Sabor,False
+2026-08-22,4170,5,Atendimento,False
+2026-08-21,4177,5,Entrega rápida,True
+2026-08-23,4181,5,Apresentação do produto,False
+2026-08-24,4185,4,Entrega rápida,True
+2026-08-22,4187,5,Sabor,False
+2026-08-24,4190,4,Atendimento,False
+2026-08-24,4197,5,Apresentação do produto,False
+2026-08-22,4209,5,Sabor,True
+2026-08-23,4217,5,Sabor,False
+2026-08-23,4229,5,Entrega rápida,True
+2026-08-26,4245,5,Apresentação do produto,False
+2026-08-27,4251,4,Atendimento,True
+2026-08-28,4255,5,Sabor,False
+2026-08-27,4270,5,Sabor,False
+2026-08-28,4278,4,Sabor,False
+2026-08-30,4297,5,Atendimento,False
+2026-08-30,4299,5,Atendimento,False
+2026-08-30,4303,4,Entrega rápida,False
+2026-08-29,4306,4,Atendimento,False
+2026-08-29,4310,4,Sabor,False
+2026-08-30,4321,5,Sabor,False
+2026-09-03,4358,5,Atendimento,False
+2026-09-03,4359,5,Sabor,False
+2026-09-04,4365,5,Sabor,True
+2026-09-06,4384,3,Atraso na entrega,True
+2026-09-07,4405,4,Atendimento,True
+2026-09-05,4412,4,Atendimento,False
+2026-09-08,4430,4,Atendimento,False
+2026-09-07,4433,5,Entrega rápida,False
+2026-09-07,4435,4,Apresentação do produto,True
+2026-09-09,4437,5,Sabor,False
+2026-09-10,4443,4,Sabor,False
+2026-09-10,4455,4,Atendimento,True
+2026-09-12,4467,5,Sabor,True
+2026-09-14,4514,5,Sabor,False
+2026-09-15,4519,5,Entrega rápida,True
+2026-09-15,4520,5,Entrega rápida,False
+2026-09-14,4521,3,Demora para responder,True
+2026-09-13,4522,4,Atendimento,False
+2026-09-19,4583,5,Sabor,False
+2026-09-20,4596,5,Sabor,False
+2026-09-20,4614,4,Sabor,False
+2026-09-22,4631,5,Sabor,True
+2026-09-23,4653,5,Entrega rápida,True
+2026-09-24,4665,5,Apresentação do produto,False
+2026-09-22,4677,4,Atendimento,False
+2026-09-24,4678,5,Apresentação do produto,True
+2026-09-24,4679,5,Apresentação do produto,False
+2026-09-25,4684,5,Apresentação do produto,False
+2026-09-26,4696,4,Atendimento,False
+2026-09-26,4700,5,Sabor,False
+2026-09-24,4707,3,Sabor abaixo do esperado,False
+2026-09-26,4712,4,Sabor,False
+2026-09-26,4719,5,Atendimento,False
+2026-09-27,4732,4,Entrega rápida,False
+2026-09-27,4763,5,Atendimento,True
+2026-10-01,4792,4,Entrega rápida,True
+2026-09-30,4806,5,Sabor,True
+2026-09-30,4819,5,Sabor,False
+2026-10-01,4830,5,Atendimento,False
+2026-10-02,4831,5,Sabor,True
+2026-10-02,4832,4,Atendimento,True
+2026-10-03,4839,5,Apresentação do produto,False
+2026-10-02,4844,5,Sabor,False
+2026-10-03,4854,5,Sabor,True
+2026-10-03,4855,5,Entrega rápida,False
+2026-10-05,4858,4,Apresentação do produto,True
+2026-10-05,4862,5,Atendimento,True
+2026-10-05,4873,4,Sabor,True
+2026-10-06,4884,4,Entrega rápida,False
+2026-10-05,4886,4,Sabor,True
+2026-10-07,4892,4,Atendimento,False
+2026-10-07,4895,5,Apresentação do produto,False
+2026-10-08,4903,5,Sabor,False
+2026-10-07,4907,4,Sabor,False
+2026-10-09,4931,5,Sabor,False
+2026-10-11,4945,4,Atendimento,False
+2026-10-12,4982,5,Apresentação do produto,False
+2026-10-14,4991,5,Sabor,False
+2026-10-15,4993,5,Apresentação do produto,False
+2026-10-15,4996,5,Entrega rápida,False
+2026-10-15,4999,3,Preço alto,True
+2026-10-13,5000,5,Sabor,True
+2026-10-14,5006,5,Entrega rápida,False
+2026-10-15,5007,5,Sabor,True
+2026-10-15,5008,5,Sabor,False
+2026-10-16,5012,4,Sabor,False
+2026-10-16,5034,5,Atendimento,False
+2026-10-17,5035,5,Entrega rápida,False
+2026-10-19,5052,4,Sabor,False
+2026-10-18,5060,4,Entrega rápida,False
+2026-10-20,5088,4,Sabor,False
+2026-10-22,5089,5,Sabor,False
+2026-10-20,5093,4,Atendimento,False
+2026-10-23,5099,5,Sabor,False
+2026-10-22,5112,5,Sabor,True
+2026-10-25,5151,5,Sabor,False
+2026-10-27,5178,4,Entrega rápida,False
+2026-10-25,5181,5,Entrega rápida,False
+2026-10-27,5182,5,Atendimento,False
+2026-10-28,5200,4,Sabor,False
+2026-10-29,5204,4,Sabor,False
+2026-10-29,5212,5,Atendimento,False
+2026-10-30,5228,5,Apresentação do produto,False
+2026-10-30,5231,5,Sabor,False
+2026-10-31,5236,5,Sabor,False
+2026-10-31,5238,4,Entrega rápida,False
+2026-11-01,5246,5,Sabor,False
+2026-11-02,5250,5,Sabor,True
+2026-10-31,5263,5,Apresentação do produto,True
+2026-11-01,5267,4,Entrega rápida,False
+2026-11-04,5284,5,Entrega rápida,False
+2026-11-04,5303,5,Apresentação do produto,False
+2026-11-04,5309,5,Atendimento,False
+2026-11-05,5312,5,Entrega rápida,False
+2026-11-05,5314,5,Atendimento,True
+2026-11-09,5364,3,Produto chegou danificado,False
+2026-11-08,5368,5,Apresentação do produto,False
+2026-11-07,5370,4,Entrega rápida,False
+2026-11-07,5373,5,Atendimento,True
+2026-11-10,5389,4,Apresentação do produto,False
+2026-11-10,5399,5,Entrega rápida,False
+2026-11-12,5406,5,Sabor,False
+2026-11-11,5407,5,Atendimento,True
+2026-11-12,5428,5,Sabor,True
+2026-11-14,5441,5,Apresentação do produto,False
+2026-11-13,5448,4,Entrega rápida,True
+2026-11-15,5458,5,Sabor,False
+2026-11-16,5485,5,Sabor,True
+2026-11-16,5494,2,Atraso na entrega,True
+2026-11-16,5502,5,Sabor,False
+2026-11-17,5511,4,Sabor,False
+2026-11-15,5515,5,Sabor,True
+2026-11-15,5516,5,Atendimento,False
+2026-11-18,5529,5,Apresentação do produto,True
+2026-11-19,5540,5,Entrega rápida,True
+2026-11-18,5552,5,Sabor,False
+2026-11-21,5569,5,Atendimento,True
+2026-11-20,5580,5,Sabor,False
+2026-11-21,5591,4,Sabor,False
+2026-11-22,5601,4,Sabor,False
+2026-11-21,5602,5,Entrega rápida,False
+2026-11-24,5631,4,Entrega rápida,True
+2026-11-22,5632,5,Entrega rápida,False
+2026-11-24,5639,4,Sabor,False
+2026-11-22,5642,4,Atendimento,False
+2026-11-23,5643,4,Atendimento,True
+2026-11-23,5647,5,Entrega rápida,True
+2026-11-24,5650,5,Sabor,True
+2026-11-24,5664,4,Sabor,False
+2026-11-26,5667,5,Entrega rápida,True
+2026-11-27,5678,5,Sabor,False
+2026-11-27,5687,5,Sabor,False
+2026-11-28,5688,5,Entrega rápida,True
+2026-11-29,5705,5,Apresentação do produto,False
+2026-11-30,5723,5,Apresentação do produto,False
+2026-11-29,5730,4,Apresentação do produto,False
+2026-11-30,5734,5,Apresentação do produto,True
+2026-11-29,5739,5,Apresentação do produto,False
