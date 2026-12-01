@@ -237,3 +237,27 @@ def numero(valor: float, casas: int = 0) -> str:
 
 def pct(valor: float, casas: int = 0) -> str:
     return f"{numero(100 * valor, casas)}%"
+
+
+# ---------------------------------------------------------------------------
+# Série mensal (minigráficos e variação dos indicadores do topo)
+# ---------------------------------------------------------------------------
+def serie_mensal(f: dict) -> pd.DataFrame:
+    p, a, r = f["pedidos"], f["atendimentos"], f["avaliacoes"]
+    s = p.groupby("mes").agg(faturamento=("valor_bruto", "sum"), pedidos=("id_pedido", "size"),
+                             lucro_bruto=("lucro_bruto", "sum"))
+    s["ticket_medio"] = s["faturamento"] / s["pedidos"]
+    if len(a):
+        a = a.assign(mes=a["data"].dt.to_period("M").dt.to_timestamp())
+        s["conversao"] = a.groupby("mes")["virou_pedido"].mean()
+    else:
+        s["conversao"] = np.nan
+    s["nota_media"] = r.groupby("mes")["nota"].mean() if len(r) else np.nan
+    return s.sort_index()
+
+
+MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
+
+
+def nome_mes(ts) -> str:
+    return f"{MESES[ts.month - 1]}/{str(ts.year)[2:]}"
