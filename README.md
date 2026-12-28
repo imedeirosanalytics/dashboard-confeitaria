@@ -163,6 +163,6 @@ dashboard-confeitaria/
 
 ## Autora
 
-**Isabela Medeiros de Araujo** · Análise de dados com Power BI e Python · Belo Horizonte · Remoto
+**Isabela Medeiros de Araujo** · Análise de dados e automação · Belo Horizonte · Remoto
 
 💼 [LinkedIn](https://www.linkedin.com/in/isabela-medeiros-de-araujo) · 📂 [Outros projetos](https://github.com/imedeirosanalytics)
